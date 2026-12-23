@@ -22,10 +22,10 @@
     "lint": "prettier --ignore-unknown --check \"**/*.md\" && markdownlint-cli2 \"**/*.md\""
   },
   "devDependencies": {
-    "lefthook": "^2.3.2",
-    "markdownlint-cli2": "^0.24.2",
+    "lefthook": "^2.3.3",
+    "markdownlint-cli2": "^0.25.0",
     "markdownlint-rule-search-replace": "^1.1.0",
-    "prettier": "^3.10.2"
+    "prettier": "^3.10.3"
   },
   "allowScripts": {
     "lefthook": true
